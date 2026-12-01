@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Collectible
   - Ramp
+  - Trampoline
   layers:
   - Default
   - TransparentFX
