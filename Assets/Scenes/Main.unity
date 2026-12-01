@@ -1552,7 +1552,7 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 0.49
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -4511,7 +4511,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 487739985218063663, guid: f8c7ce6178f2ecf4ba6b84c6627e4a82, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 31.95
+      value: 31.8
       objectReference: {fileID: 0}
     - target: {fileID: 487739985218063663, guid: f8c7ce6178f2ecf4ba6b84c6627e4a82, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4547,7 +4547,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8385104874685203962, guid: f8c7ce6178f2ecf4ba6b84c6627e4a82, type: 3}
       propertyPath: m_Name
-      value: Collectible3 (1)
+      value: Collectible4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9938,6 +9938,10 @@ PrefabInstance:
       propertyPath: collectedPopup
       value: 
       objectReference: {fileID: 1628163490}
+    - target: {fileID: 7253411637034275536, guid: a17158e4d635ae7418441b182c78cde8, type: 3}
+      propertyPath: trampolineTimer
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7253411637034275536, guid: a17158e4d635ae7418441b182c78cde8, type: 3}
       propertyPath: movementSmoothing
       value: 5

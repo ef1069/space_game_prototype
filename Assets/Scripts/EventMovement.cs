@@ -16,6 +16,7 @@ public class EventMovement : MonoBehaviour
     protected Vector2 moveInput;
     private bool canJump = true;
     public float jumpTime = 1.2f;
+    public float trampolineTimer = 3.0f;
     public float downForce = 10.0f;
     public float rampModifier = 20.0f;
     public GameObject collectedPopup;
@@ -53,7 +54,7 @@ public class EventMovement : MonoBehaviour
         if (canJump == true) {
             rb.AddForce(Vector3.up * force, ForceMode.Impulse);
             canJump = false;
-            StartCoroutine(ResetJump());
+            StartCoroutine(ResetJump(jumpTime));
         }
     }
 
@@ -62,9 +63,9 @@ public class EventMovement : MonoBehaviour
         rb.AddForce(Vector3.down * downForce, ForceMode.Impulse);
     }
 
-    private IEnumerator ResetJump()
+    private IEnumerator ResetJump(float timer)
     {
-        yield return new WaitForSeconds(jumpTime);
+        yield return new WaitForSeconds(timer);
         canJump = true;
     }
 
@@ -99,6 +100,12 @@ public class EventMovement : MonoBehaviour
         {
             force = rampModifier;
             rb.freezeRotation = false;
+        }
+
+        if (other.gameObject.CompareTag("Trampoline"))
+        {
+            canJump = false;
+            StartCoroutine(ResetJump(trampolineTimer));
         }
     }
 
