@@ -549,7 +549,7 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.05035293, g: 0.040108997, b: 0.9811321, a: 1}
+    m_NormalColor: {r: 0, g: 0.7292603, b: 1, a: 1}
     m_HighlightedColor: {r: 0, g: 0.23980546, b: 1, a: 1}
     m_PressedColor: {r: 0, g: 0.52797985, b: 1, a: 1}
     m_SelectedColor: {r: 1, g: 0, b: 0.9227278, a: 1}
@@ -682,7 +682,7 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0, g: 0, b: 1, a: 1}
+    m_NormalColor: {r: 0, g: 0.7292603, b: 1, a: 1}
     m_HighlightedColor: {r: 0, g: 0.23980546, b: 1, a: 1}
     m_PressedColor: {r: 0, g: 0.52797985, b: 1, a: 1}
     m_SelectedColor: {r: 1, g: 0, b: 1, a: 1}

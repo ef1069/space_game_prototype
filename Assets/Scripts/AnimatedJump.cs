@@ -69,4 +69,12 @@ public class AnimatedJump : MonoBehaviour
         jumpPhase = JumpPhase.Ascending;
         stretchTimer = ascentStretchDuration;
     }
+
+    public void OnCollisionEnter(Collision other){
+        if (other.gameObject.CompareTag("Trampoline"))
+        {
+            jumpPhase = JumpPhase.Ascending;
+            stretchTimer = ascentStretchDuration;
+        }
+    }
 }
