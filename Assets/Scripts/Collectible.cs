@@ -26,6 +26,7 @@ public class Collectible : MonoBehaviour
             if (other.CompareTag("Player"))
             {
                 FindAnyObjectByType<ScoreKeeper>().ScorePoint();
+                FindAnyObjectByType<CollectEffect>().PlayEffect(startPosition);
                 Destroy(gameObject);
                 audioPlayer.Play();
             }

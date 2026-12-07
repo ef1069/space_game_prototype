@@ -1,17 +1,12 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class CollectEffect : MonoBehaviour
 {
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public ParticleSystem collectParticles;
+    public void PlayEffect(Vector3 newPosition)
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        collectParticles.transform.position = newPosition;
+        collectParticles.Play();
     }
 }
