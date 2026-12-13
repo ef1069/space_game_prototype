@@ -5,7 +5,7 @@ using System.Collections;
 public class ScoreKeeper : MonoBehaviour
 {
     public Text scoreText;
-    double score = 0.0f;
+    public double score = 0.0f;
     public GameObject collectedPopup;
     void FixedUpdate()
     {
@@ -15,11 +15,14 @@ public class ScoreKeeper : MonoBehaviour
     public void ScorePoint()
     {
         score++;
+        if (score == 4)
+        {
+            FindAnyObjectByType<GameOverScript>().ShowMenu();
+        }
     }
 
     private void UpdateDisplay()
     {
         scoreText.text = $"{score}/4";
-    }  
-
+    }
 }

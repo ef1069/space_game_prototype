@@ -92,7 +92,9 @@ public class EventMovement : MonoBehaviour
                 return;
             }
 
-            StartCoroutine(ShowCollectibleEffect());
+            if (FindAnyObjectByType<ScoreKeeper>().score < 4){
+                StartCoroutine(ShowCollectibleEffect());
+            }
         }
     }
     void OnCollisionEnter(Collision other)

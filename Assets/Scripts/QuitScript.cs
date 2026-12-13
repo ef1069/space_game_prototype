@@ -15,7 +15,7 @@ public class QuitScript : MonoBehaviour
     }
     void Update()
     {
-        if (Keyboard.current.escapeKey.isPressed)
+        if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             ShowQuit();
         }
