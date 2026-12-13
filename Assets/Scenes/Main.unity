@@ -12300,7 +12300,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1675810594
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12994,7 +12994,7 @@ PrefabInstance:
     - target: {fileID: 7253411637034275536, guid: a17158e4d635ae7418441b182c78cde8, type: 3}
       propertyPath: collectedPopup
       value: 
-      objectReference: {fileID: 1628163490}
+      objectReference: {fileID: 631669895}
     - target: {fileID: 7253411637034275536, guid: a17158e4d635ae7418441b182c78cde8, type: 3}
       propertyPath: trampolineTimer
       value: 2
