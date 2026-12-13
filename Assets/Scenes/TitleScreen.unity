@@ -923,6 +923,7 @@ GameObject:
   m_Component:
   - component: {fileID: 712801804}
   - component: {fileID: 712801805}
+  - component: {fileID: 712801806}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -952,11 +953,27 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 712801803}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ee95c58b65ea0d249a1157f3fab292cb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuitScript
+  quitMenu: {fileID: 0}
+  player: {fileID: 0}
+  movement: {fileID: 0}
+  firstSelectedButton: {fileID: 0}
+--- !u!114 &712801806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 712801803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7710880596215f44483087bbf2fe3ae0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuQuit
 --- !u!1 &941990454
 GameObject:
   m_ObjectHideFlags: 0

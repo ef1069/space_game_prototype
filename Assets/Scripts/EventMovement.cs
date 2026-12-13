@@ -13,13 +13,13 @@ public class EventMovement : MonoBehaviour
     public float force = 10.0f;
     public float horizSpeed = 10.0f;
     public float forceDefault = 10.0f;
+    public GameObject collectedPopup;
     protected Vector2 moveInput;
     private bool canJump = true;
     public float jumpTime = 1.2f;
     public float trampolineTimer = 3.0f;
     public float downForce = 10.0f;
     public float rampModifier = 20.0f;
-    public GameObject collectedPopup;
     [SerializeField] private float movementSmoothing = 12.0f;
     private Vector3 smoothedMoveVelocity;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -31,6 +31,8 @@ public class EventMovement : MonoBehaviour
         {
             originalMaterial = mr.sharedMaterial;
         }
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 
     // FixedUpdate is called once per frame
@@ -90,7 +92,6 @@ public class EventMovement : MonoBehaviour
                 return;
             }
 
-
             StartCoroutine(ShowCollectibleEffect());
         }
     }
@@ -133,5 +134,4 @@ public class EventMovement : MonoBehaviour
         collectedPopup.SetActive(false);
         mr.material = originalMaterial;
     } 
-
 }
